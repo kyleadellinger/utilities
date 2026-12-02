@@ -8,7 +8,12 @@ import sys
 def run_cmd(cmd: str, *, timeout: int = 10) -> subprocess.CompletedProcess|None:
     _cmd = shlex.split(cmd)
     try:
-        r = subprocess.run(_cmd, timeout=timeout, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+        r = subprocess.run(
+                _cmd,
+                timeout=timeout,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.STDOUT
+            )
     except TimeoutError:
         print(f"Error: Timeout running '{cmd}'")
         return
