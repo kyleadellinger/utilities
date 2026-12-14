@@ -2,7 +2,6 @@
 
 # notes on converting .cert to .crt
 # debian only supports X509 form, aka .crt
-
 read -p "full file path and name of cert to convert: " CERT_PATH
 read -p "name of converted cert: " NEW_NAME
 
